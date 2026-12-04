@@ -1,0 +1,76 @@
+footer {
+    background-color: rgb(5, 5, 169);
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+
+    .footer-up {
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+
+
+        div {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            color: white;
+        }
+
+
+        img {
+            border-radius: 25px;
+            object-fit: cover;
+            height: 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .iconebi {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            flex-direction: row;
+
+            i {
+                font-size: 1.5rem;
+            }
+        }
+
+    }
+
+
+    .footer-down {
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+    }
+
+}
+
+@media (max-width: 1056px) {
+
+    .footer-up,
+    .foot,
+    .page1-main-up {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .foto1,
+    .foto2,
+    .foto3 {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 70% !important;
+
+    }
+
+}

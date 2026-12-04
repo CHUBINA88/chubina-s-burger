@@ -1,0 +1,65 @@
+nav {
+    background-color: rgb(5, 5, 169);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+
+
+
+
+
+    img {
+        border-radius: 25px;
+        object-fit: cover;
+        height: 3rem;
+
+    }
+
+    dialog {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+
+        a {
+            color: white;
+
+
+            &:hover {
+                color: red;
+            }
+        }
+
+
+
+
+
+
+    }
+
+
+    .icon {
+        display: flex;
+        gap: 0.8rem;
+
+
+
+        button {
+            color: white;
+            background-color: rgb(52, 50, 50);
+            border: none;
+            border-radius: 10px;
+            height: 2rem;
+        }
+
+        i {
+            font-size: 1.5rem;
+            color: white;
+        }
+
+    }
+
+
+
+
+}
