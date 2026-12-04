@@ -17,10 +17,10 @@ nav dialog {
   flex-wrap: wrap;
 }
 nav dialog a {
-  color: white;
+  color: red;
 }
 nav dialog a:hover {
-  color: red;
+  color: rgb(8, 6, 6);
 }
 nav .icon {
   display: flex;
