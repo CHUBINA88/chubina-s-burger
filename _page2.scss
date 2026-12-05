@@ -1,0 +1,64 @@
+
+.index2 {
+    height: auto;
+    width: 100%;
+    
+
+    .inedx2-main-left {
+        width: 70%;
+        padding: 3rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2rem;
+
+
+
+        .card {
+           width: 100%;
+           max-width: 18rem;
+           height: 24rem;
+           border-radius: 10px;
+           border: 2px solid rgba(0, 0, 0, 0.163);
+           display: flex;
+           justify-content: center;
+           align-items: center;
+           flex-direction: column;
+               
+
+           img {
+            width: 95%;
+            height: 80%;
+            border-radius: 10px;
+            transition: all 0.5s;
+
+            &:hover {
+                transform: scale(1.2);
+                background-color: rgb(5, 5, 169);
+                border: 2px solid red;
+            }
+   
+           }
+
+           b:hover {
+            color: red;
+           }
+
+
+           .card-down {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+           }
+
+
+        }
+    }
+
+}
+
+
+
+img:hover {
+    transform: scale(2rem);
+}

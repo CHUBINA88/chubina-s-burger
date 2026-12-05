@@ -22,7 +22,7 @@
             object-fit: cover;
             border-radius: 10px;
             border: 2px dashed red;
-
+            transition: all 0.5s;
             &:hover {
                 transform: scale(1.2);
             }
@@ -33,15 +33,18 @@
         .foto1 {
             width: 40%;
             height: 70%;
+            animation: left 1s  ;
         }
         .foto2 {
              width: 30%;
             height: 40%;
+            animation: down 1s ;
         }
 
         .foto3 {
              width: 30%;
             height: 40%;
+            animation: right 1s;
         }
     }
 
@@ -67,5 +70,36 @@
         
     }
 
+}
+
+@keyframes left {
+    from {
+        transform: translateX(-10rem);
+    }
+
+    to {
+        transform: translateX(0rem);
+    }
+}
+
+
+@keyframes down {
+    from {
+        transform: translateY(15rem);
+    }
+    to {
+        transform: translateY(0rem);
+    }
+}
+
+
+@keyframes right {
+    from {
+        transform: translateX(10rem);
+    }
+
+    to {
+        transform: translateX(0rem);
+    }
 }
 

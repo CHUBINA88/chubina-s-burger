@@ -115,6 +115,7 @@ footer .footer-down {
      object-fit: cover;
   border-radius: 10px;
   border: 2px dashed red;
+  transition: all 0.5s;
 }
 .page1 .page1-main-up img:hover {
   transform: scale(1.2);
@@ -122,14 +123,17 @@ footer .footer-down {
 .page1 .page1-main-up .foto1 {
   width: 40%;
   height: 70%;
+  animation: left 1s;
 }
 .page1 .page1-main-up .foto2 {
   width: 30%;
   height: 40%;
+  animation: down 1s;
 }
 .page1 .page1-main-up .foto3 {
   width: 30%;
   height: 40%;
+  animation: right 1s;
 }
 .page1 .page1-main-down {
   height: 50%;
@@ -144,6 +148,77 @@ footer .footer-down {
      object-fit: cover;
   width: 90%;
   min-height: 20rem;
+}
+
+@keyframes left {
+  from {
+    transform: translateX(-10rem);
+  }
+  to {
+    transform: translateX(0rem);
+  }
+}
+@keyframes down {
+  from {
+    transform: translateY(15rem);
+  }
+  to {
+    transform: translateY(0rem);
+  }
+}
+@keyframes right {
+  from {
+    transform: translateX(10rem);
+  }
+  to {
+    transform: translateX(0rem);
+  }
+}
+.index2 {
+  height: auto;
+  width: 100%;
+}
+.index2 .inedx2-main-left {
+  width: 70%;
+  padding: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+.index2 .inedx2-main-left .card {
+  width: 100%;
+  max-width: 18rem;
+  height: 24rem;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 0, 0, 0.163);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.index2 .inedx2-main-left .card img {
+  width: 95%;
+  height: 80%;
+  border-radius: 10px;
+  transition: all 0.5s;
+}
+.index2 .inedx2-main-left .card img:hover {
+  transform: scale(1.2);
+  background-color: rgb(5, 5, 169);
+  border: 2px solid red;
+}
+.index2 .inedx2-main-left .card b:hover {
+  color: red;
+}
+.index2 .inedx2-main-left .card .card-down {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+img:hover {
+  transform: scale(2rem);
 }
 
 body {
