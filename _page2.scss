@@ -2,14 +2,16 @@
 .index2 {
     height: auto;
     width: 100%;
+    display: flex;
     
 
     .inedx2-main-left {
-        width: 70%;
-        padding: 3rem;
+        width: 80%;
+        padding: 5rem;
         display: flex;
         flex-wrap: wrap;
         gap: 2rem;
+        
 
 
 
@@ -49,10 +51,17 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
+            gap: 1rem;
            }
 
 
         }
+    }
+
+
+    .index-main-right {
+        width: 20%;
+        
     }
 
 }
@@ -62,3 +71,25 @@
 img:hover {
     transform: scale(2rem);
 }
+
+
+@media (max-width: 1000px) {
+    .inedx2-main-left {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .card {
+        width: 50%;
+    }
+ 
+
+    
+    .index-main-right {
+        width: 0rem;
+     }
+
+}
+
+
