@@ -1,9 +1,10 @@
 footer {
-    background-color: rgb(5, 5, 169);
-    display: flex;
+    background-color:red;
+    display: flex; 
     flex-direction: column;
     height: auto;
     width: 100%;
+    font-size: 1.5rem;
 
     .footer-up {
         padding: 1rem;

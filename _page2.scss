@@ -1,4 +1,9 @@
 
+img {
+    cursor: pointer;
+}
+
+
 .index2 {
     height: auto;
     width: 100%;
@@ -6,8 +11,9 @@
     
 
     .inedx2-main-left {
-        width: 80%;
-        padding: 5rem;
+        width: 100%;
+        margin: 8rem;
+        
         display: flex;
         flex-wrap: wrap;
         gap: 2rem;
@@ -35,8 +41,8 @@
 
             &:hover {
                 transform: scale(1.2);
-                background-color: rgb(5, 5, 169);
-                border: 2px solid red;
+                background-color: red;
+                border: 2px solid rgb(5, 5, 169);
             }
    
            }
@@ -59,10 +65,7 @@
     }
 
 
-    .index-main-right {
-        width: 20%;
-        
-    }
+    
 
 }
 
@@ -85,10 +88,7 @@ img:hover {
     }
  
 
-    
-    .index-main-right {
-        width: 0rem;
-     }
+
 
 }
 

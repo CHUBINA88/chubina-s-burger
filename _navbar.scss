@@ -1,10 +1,9 @@
 nav {
-    background-color: rgb(5, 5, 169);
+    background-color:red;
     position: sticky;
     top: 0;
     z-index: 1;
-
-
+    
 
 
 
@@ -20,13 +19,15 @@ nav {
         justify-content: center;
         align-items: center;
         flex-wrap: wrap;
+        background-color: red;
+        font-size: 1.5rem;
 
         a {
-            color: red;
+            color: black;
 
 
             &:hover {
-                color: rgb(8, 6, 6);
+                color: silver;
             }
         }
 
@@ -41,6 +42,8 @@ nav {
     .icon {
         display: flex;
         gap: 0.8rem;
+        justify-content: center;
+        align-items: center;
 
 
 
@@ -49,7 +52,12 @@ nav {
             background-color: rgb(52, 50, 50);
             border: none;
             border-radius: 10px;
-            height: 2rem;
+            height: 3rem;
+
+
+            &:hover {
+                background-color: rgba(0, 0, 0, 0.771);
+            }
         }
 
         i {
@@ -63,3 +71,10 @@ nav {
 
 
 }
+
+
+
+
+
+
+
