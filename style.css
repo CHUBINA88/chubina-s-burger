@@ -193,8 +193,10 @@ img {
 }
 .index2 .inedx2-main-left {
   width: 100%;
-  margin: 8rem;
+  padding: 2rem;
   display: flex;
+  justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
   gap: 2rem;
 }
@@ -208,6 +210,11 @@ img {
   justify-content: center;
   align-items: center;
   flex-direction: column;
+}
+@media (max-width: 500px) {
+  .index2 .inedx2-main-left .card {
+    width: 15rem;
+  }
 }
 .index2 .inedx2-main-left .card img {
   width: 95%;
@@ -332,19 +339,19 @@ img:hover {
 .index3-center .index3-center-middle {
   display: flex;
 }
-.index3-center .middle-left {
+.index3-center .index3-center-middle .middle-left {
   margin: 3rem;
   width: 30%;
   height: 100%;
 }
-.index3-center .middle-left img {
+.index3-center .index3-center-middle .middle-left img {
   margin-left: 5rem;
   padding: 2rem;
   width: 90%;
   display: block;
 }
 @media (max-width: 900px) {
-  .index3-center .middle-left img {
+  .index3-center .index3-center-middle .middle-left img {
     display: none;
   }
 }
@@ -358,7 +365,9 @@ img:hover {
   align-items: center;
 }
 .index3-center .middle-right {
-  width: 70%;
+  padding: 1rem;
+  margin: 1rem;
+  width: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -370,6 +379,7 @@ img:hover {
     width: 1000%;
     justify-content: center;
     align-items: center;
+    margin-right: 10rem;
   }
 }
 .index3-center .middle-right .index3-right-start {
@@ -396,18 +406,18 @@ img:hover {
   background-color: silver;
   border-radius: 10px;
 }
-.index3-center .index3-right-center {
+.index3-center index3-center-middle .index3-right-center {
   padding: 2rem;
   border-bottom: 1px solid black;
   width: 80%;
   display: flex;
   flex-direction: column;
 }
-.index3-center .index3-right-center .forme-group {
+.index3-center index3-center-middle .index3-right-center .forme-group {
   display: flex;
   flex-direction: column;
 }
-.index3-center .index3-right-center .forme-group select {
+.index3-center index3-center-middle .index3-right-center .forme-group select {
   width: 80%;
   height: 2rem;
   border: 1px solid rgba(0, 0, 0, 0.395);
@@ -653,10 +663,19 @@ img:hover {
   align-items: center;
 }
 
+.index6 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
 .index6 h1 {
   padding: 2rem;
 }
-.index6 .big-wendys-map {
+.index6 .big-map {
+  width: 100%;
+}
+.index6 .big-map .big-wendys-map {
   padding: 1rem;
   width: 100%;
 }
@@ -679,7 +698,7 @@ img:hover {
   flex-direction: column;
 }
 .index6 .index6-box {
-  margin: 5rem;
+  margin: 1rem;
   width: 90%;
   min-height: 40rem;
   border: 1px solid silver;
@@ -701,7 +720,7 @@ img:hover {
 }
 .index6 .index6-box .box-left .small-map {
   width: 100%;
-  height: 50rem;
+  min-height: 50rem;
 }
 .index6 .index6-box .box-right {
   width: 50%;
