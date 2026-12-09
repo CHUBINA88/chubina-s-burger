@@ -51,6 +51,12 @@
                     width: 90%;
                     border-radius: 10px;
                     transition: all 0.5s;
+                    animation: index3 alternate 1.5s ;
+                    display: block;
+
+                    @media (max-width:900px) {
+                        display: none;
+                    }
 
                  &:hover {
                     transform: translateY(-0.5rem);
@@ -69,7 +75,13 @@
                     height: 50%;
                     object-fit: cover;
                     border-radius: 10px;
-                     transition: all 0.5s;
+                    transition: all 0.5s;
+                    animation: index3 alternate 1.5s;
+
+                    @media (max-width:900px) {
+                       display: none;
+
+                    }
 
                     &:hover {
                         transform: translateY(-0.5rem);
@@ -191,6 +203,8 @@
         padding: 2rem;
         border-bottom: 1px solid black;
         width: 80%;
+        display: flex;
+        flex-direction: column;
 
 
         .forme-group {
@@ -227,6 +241,62 @@
 
 
 
+}
+
+
+.index3-main-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    gap: 2rem;
+
+    @media (max-width:900px) {
+        flex-direction: column;
+    }
+
+    .info-turebi {
+        width: 50%;
+        flex-wrap: wrap;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+
+        @media (max-width:900px) {
+            width: 100%;
+        }
+    }
+
+
+    .index3-main-foto {
+        width: 50%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @media (max-width:900px) {
+            width: 100%;
+        }
+
+
+        img {
+            border-radius: 10px;
+            width: 70%;
+            height: 40%;
+        }
+    }
+}
+
+
+@keyframes index3 {
+    from {
+        transform: translateY(18rem);
+    }
+
+    to {
+        transform: translateY(0rem);
+    }
 }
 
 
